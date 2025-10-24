@@ -1,17 +1,3 @@
-'''import pandas as pd
-from linear_regression import LinearRegression
-
-data = pd.read_csv('winequality-red.csv', sep=';')
-X = data[['fixed acidity','volatile acidity','citric acid','residual sugar','chlorides','free sulfur dioxide','total sulfur dioxide','density','pH','sulphates','alcohol']]
-y = data['quality']
-
-model = LinearRegression()
-model.fit(X.values, y.values)
-predictions = model.predict(X.values)
-print(predictions)
-print("Loss:", model.loss(X.values, y.values))
-'''
-
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
